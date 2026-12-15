@@ -21,6 +21,8 @@
 
 ---
 
+> Unofficial community tool. Not affiliated with or endorsed by Anthropic. "Claude" is a trademark of Anthropic.
+
 ## What Is This?
 
 If you switch between Claude's **official subscription** and **third-party API routing** (e.g. via ccswitch / CC Switch), you may notice that your **local agent-mode sessions** (Cowork) and **Code-mode sessions** (Claude Code) are isolated per account. Each provider login creates a different account ID under `~/Library/Application Support/Claude/`, so the app only shows sessions belonging to the *currently logged-in* account. Your other sessions appear to "vanish" — but they are still on disk, just in a different directory.
@@ -242,6 +244,12 @@ A: These scripts target the current structure as of mid-2026. If Claude Desktop 
 
 **Q: I see `claude-code-sessions` and `local-agent-mode-sessions`. Which is which?**
 A: `claude-code-sessions` = Code tab (terminal agent, workspace-enabled). `local-agent-mode-sessions` = Cowork tab (local agent with chat UI).
+
+---
+
+## Status
+
+First public release (June 2026); no tagged version yet. Tested on macOS 14 and later against the Claude Desktop on-disk layout of mid-2026. If the app changes that layout, the scripts may need updating, so every script backs up before it changes anything. See [CHANGELOG.md](CHANGELOG.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
